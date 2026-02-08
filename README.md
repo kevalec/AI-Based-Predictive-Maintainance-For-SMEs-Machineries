@@ -1,2 +1,2 @@
 # AI-Based-Predictive-Maintainance-For-SMEs-Machineries
-The AI-Driven Predictive Maintenance System for Small Businesses is a mobile-first application designed to predict equipment failures in advance using machine learning, helping reduce unplanned downtime and maintenance costs.The trained model is deployed through a FastAPI backend served using Uvicorn, ensuring low-latency and real-time predictions.
+The AI-Driven Predictive Maintenance System for Small Businesses is a website based project designed to predict equipment failures in advance using machine learning, helping reduce unplanned downtime and maintenance costs.The trained model is deployed through a FastAPI backend served using Uvicorn, ensuring low-latency and real-time predictions.
